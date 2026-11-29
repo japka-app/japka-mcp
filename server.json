@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.japka-app/japka",
+  "title": "Japka Expense Tracker",
+  "description": "Ask ChatGPT, Claude or any AI chat about your Japka expenses, budgets and shared feeds. Read-only.",
+  "version": "1.0.0",
+  "websiteUrl": "https://japka-app.com/guides/connect-ai-chat-mcp",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://japka-app.com/mcp" }
+  ]
+}
