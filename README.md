@@ -136,6 +136,7 @@ ChatGPT, Claude, Gemini, Grok, Perplexity, and any client with remote MCP + OAut
 - Website: <https://japka-app.com>
 - All guides: <https://japka-app.com/guides>
 - Claude directory: <https://claude.ai/directory/connectors/japka>
+- LinkedIn: <https://www.linkedin.com/company/japka-app>
 - Support: hello@japka-app.com
 
 This repo holds docs only. The server is hosted by Japka; source is not public.
