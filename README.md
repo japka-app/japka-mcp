@@ -15,6 +15,8 @@ One URL for every client. Streamable HTTP + OAuth. Sign in to Japka, press **All
 - *"How much did I spend on food last month?"*
 - *"What were my 5 biggest expenses this month?"*
 - *"What's my savings rate for the last 3 months?"*
+- *"Am I within my monthly spending goal?"*
+- *"What is my net worth, and how did it change?"*
 - *"How much did Dana add to our shared feed this month?"*
 
 ![Japka in the Claude Connectors directory](images/claude-1.png)
@@ -91,12 +93,15 @@ Registry entry: [`server.json`](server.json) (`com.japka-app/japka`).
 
 ## Tools exposed
 
-Both tools are annotated `readOnlyHint: true`.
+All tools are annotated `readOnlyHint: true`.
 
 | Tool | What it does |
 |---|---|
 | `list_transactions` | Find transactions by date range, category, income/expense, or text in payee, title, note or location. Own and shared feeds, newest first. |
 | `spending_summary` | Totals for a period: income, expenses, net, by category, by month and by feed owner. Japka sums on the server, so the AI never does the arithmetic. |
+| `upcoming_payments` | Subscription renewals, next installments and future-dated entries. |
+| `get_goals` | Weekly, monthly and yearly spending limits and income goals, in total and by category, with progress. |
+| `net_worth` | All recorded income minus all expenses since your first transaction, month by month. |
 
 ![Claude answering a food spending question with Japka data](images/claude-3.png)
 
